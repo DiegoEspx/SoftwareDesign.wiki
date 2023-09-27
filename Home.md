@@ -1,0 +1,2 @@
+![Diagrama de Publicacion](https://online.visual-paradigm.com/w/dkirkxiy/diagrams/#diagram:workspace=dkirkxiy&proj=0&id=6&type=ClassDiagram)
+![Diagrama de Cuenta](https://online.visual-paradigm.com/w/dkirkxiy/diagrams/#diagram:workspace=dkirkxiy&proj=0&id=5&type=ClassDiagram)
