@@ -2,3 +2,4 @@
 [Diagrama Cuenta](https://online.visual-paradigm.com/w/dkirkxiy/diagrams/#diagram:workspace=dkirkxiy&proj=0&id=5&type=ClassDiagram)
 [Diagrama de Fabrica de Carros](https://online.visual-paradigm.com/w/dkirkxiy/diagrams/#diagram:workspace=dkirkxiy&proj=0&id=8&type=ClassDiagram)
 [Diagrama Direccion](https://online.visual-paradigm.com/w/dkirkxiy/diagrams/#diagram:workspace=dkirkxiy&proj=0&id=7&type=ClassDiagram)
+[diseño.txt](https://github.com/DiegoEspx/SoftwareDesign/files/12743384/diseno.txt)
